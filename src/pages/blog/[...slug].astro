@@ -1,14 +1,17 @@
+
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BlogPost from '../../layouts/BlogPost.astro';
 
 export async function getStaticPaths() {
 	const posts = await getCollection('blog');
+
 	return posts.map((post) => ({
 		params: { slug: post.id },
 		props: post,
 	}));
 }
+
 type Props = CollectionEntry<'blog'>;
 
 const post = Astro.props;
@@ -16,5 +19,108 @@ const { Content } = await render(post);
 ---
 
 <BlogPost {...post.data}>
-	<Content />
+	<article class="article-content">
+		<Content />
+	</article>
 </BlogPost>
+
+<style>
+	.article-content {
+		width: 100%;
+		max-width: 760px;
+		margin: 0 auto;
+		color: #34443c;
+		font-size: 17px;
+		line-height: 1.9;
+	}
+
+	.article-content :global(h2) {
+		margin-top: 2.5em;
+		margin-bottom: 0.8em;
+		color: #102d24;
+		font-size: 2rem;
+		line-height: 1.25;
+		letter-spacing: -0.04em;
+	}
+
+	.article-content :global(h3) {
+		margin-top: 2em;
+		margin-bottom: 0.7em;
+		color: #102d24;
+		font-size: 1.45rem;
+		line-height: 1.35;
+	}
+
+	.article-content :global(p) {
+		margin: 0 0 1.5em;
+	}
+
+	.article-content :global(a) {
+		color: #24784e;
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
+
+	.article-content :global(a:hover) {
+		color: #102d24;
+	}
+
+	.article-content :global(ul),
+	.article-content :global(ol) {
+		margin: 1.5em 0;
+		padding-left: 1.5em;
+	}
+
+	.article-content :global(li) {
+		margin-bottom: 0.6em;
+		padding-left: 0.3em;
+	}
+
+	.article-content :global(blockquote) {
+		margin: 2em 0;
+		padding: 1.2em 1.5em;
+		border-left: 4px solid #24784e;
+		background: #f2f6f1;
+		color: #42584c;
+	}
+
+	.article-content :global(img) {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin: 2em 0;
+		border-radius: 12px;
+	}
+
+	.article-content :global(pre) {
+		overflow-x: auto;
+		padding: 1.5em;
+		border-radius: 10px;
+		background: #102d24;
+		color: #ffffff;
+	}
+
+	.article-content :global(code) {
+		font-size: 0.9em;
+	}
+
+	.article-content :global(hr) {
+		margin: 3em 0;
+		border: 0;
+		border-top: 1px solid #e2e9e3;
+	}
+
+	@media (max-width: 720px) {
+		.article-content {
+			font-size: 16px;
+		}
+
+		.article-content :global(h2) {
+			font-size: 1.65rem;
+		}
+
+		.article-content :global(h3) {
+			font-size: 1.3rem;
+		}
+	}
+</style>

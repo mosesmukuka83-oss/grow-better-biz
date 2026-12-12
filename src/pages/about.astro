@@ -1,63 +1,455 @@
 ---
-import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
-import Layout from '../layouts/BlogPost.astro';
+const currentYear = new Date().getFullYear();
+
+const topics = [
+  {
+    number: "01",
+    title: "Business Growth",
+    tone: "green",
+    description:
+      "Learn about business planning, management, productivity, decision-making, and strategies for building sustainable businesses.",
+  },
+  {
+    number: "02",
+    title: "Marketing and SEO",
+    tone: "light",
+    description:
+      "Explore digital marketing, search engine optimisation, content strategy, online visibility, and ways to reach potential customers.",
+  },
+  {
+    number: "03",
+    title: "Entrepreneurship",
+    tone: "dark",
+    description:
+      "Discover practical lessons about starting a business, identifying opportunities, understanding customers, and developing entrepreneurial skills.",
+  },
+  {
+    number: "04",
+    title: "Business Resources",
+    tone: "pale",
+    description:
+      "Find useful guides, templates, tools, and educational resources designed to turn business knowledge into practical progress.",
+  },
+];
 ---
 
-<Layout
-	title="About Me"
-	description="Lorem ipsum dolor sit amet"
-	pubDate={new Date('August 08 2021')}
-	heroImage={AboutHeroImage}
->
-	<p>
-		Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-		labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo
-		viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam
-		adipiscing. In hac habitasse platea dictumst vestibulum. Sagittis purus sit amet volutpat. Netus
-		et malesuada fames ac turpis egestas. Eget magna fermentum iaculis eu non diam phasellus
-		vestibulum lorem. Varius sit amet mattis vulputate enim. Habitasse platea dictumst quisque
-		sagittis. Integer quis auctor elit sed vulputate mi. Dictumst quisque sagittis purus sit amet.
-	</p>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Get to know Grow Better Biz: practical business knowledge, marketing guidance, SEO education, and useful resources for entrepreneurs and small businesses."
+    />
+    <meta name="theme-color" content="#102b25" />
+    <title>About Grow Better Biz | Practical Business Knowledge</title>
+  </head>
 
-	<p>
-		Morbi tristique senectus et netus. Id semper risus in hendrerit gravida rutrum quisque non
-		tellus. Habitasse platea dictumst quisque sagittis purus sit amet. Tellus molestie nunc non
-		blandit massa. Cursus vitae congue mauris rhoncus. Accumsan tortor posuere ac ut. Fringilla urna
-		porttitor rhoncus dolor. Elit ullamcorper dignissim cras tincidunt lobortis. In cursus turpis
-		massa tincidunt dui ut ornare lectus. Integer feugiat scelerisque varius morbi enim nunc.
-		Bibendum neque egestas congue quisque egestas diam. Cras ornare arcu dui vivamus arcu felis
-		bibendum. Dignissim suspendisse in est ante in nibh mauris. Sed tempus urna et pharetra pharetra
-		massa massa ultricies mi.
-	</p>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="/" class="brand" aria-label="Grow Better Biz home">
+          Grow Better <span>Biz.</span>
+        </a>
 
-	<p>
-		Mollis nunc sed id semper risus in. Convallis a cras semper auctor neque. Diam sit amet nisl
-		suscipit. Lacus viverra vitae congue eu consequat ac felis donec. Egestas integer eget aliquet
-		nibh praesent tristique magna sit amet. Eget magna fermentum iaculis eu non diam. In vitae
-		turpis massa sed elementum. Tristique et egestas quis ipsum suspendisse ultrices. Eget lorem
-		dolor sed viverra ipsum. Vel turpis nunc eget lorem dolor sed viverra. Posuere ac ut consequat
-		semper viverra nam. Laoreet suspendisse interdum consectetur libero id faucibus. Diam phasellus
-		vestibulum lorem sed risus ultricies tristique. Rhoncus dolor purus non enim praesent elementum
-		facilisis. Ultrices tincidunt arcu non sodales neque. Tempus egestas sed sed risus pretium quam
-		vulputate. Viverra suspendisse potenti nullam ac tortor vitae purus faucibus ornare. Fringilla
-		urna porttitor rhoncus dolor purus non. Amet dictum sit amet justo donec enim.
-	</p>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/blog/">Blog</a>
+          <a href="/about/" aria-current="page">About</a>
+          <a href="/#resources">Resources</a>
+        </nav>
 
-	<p>
-		Mattis ullamcorper velit sed ullamcorper morbi tincidunt. Tortor posuere ac ut consequat semper
-		viverra. Tellus mauris a diam maecenas sed enim ut sem viverra. Venenatis urna cursus eget nunc
-		scelerisque viverra mauris in. Arcu ac tortor dignissim convallis aenean et tortor at. Curabitur
-		gravida arcu ac tortor dignissim convallis aenean et tortor. Egestas tellus rutrum tellus
-		pellentesque eu. Fusce ut placerat orci nulla pellentesque dignissim enim sit amet. Ut enim
-		blandit volutpat maecenas volutpat blandit aliquam etiam. Id donec ultrices tincidunt arcu. Id
-		cursus metus aliquam eleifend mi.
-	</p>
+        <a href="/blog/" class="nav-cta">Explore articles <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
 
-	<p>
-		Tempus quam pellentesque nec nam aliquam sem. Risus at ultrices mi tempus imperdiet. Id porta
-		nibh venenatis cras sed felis eget velit. Ipsum a arcu cursus vitae. Facilisis magna etiam
-		tempor orci eu lobortis elementum. Tincidunt dui ut ornare lectus sit. Quisque non tellus orci
-		ac. Blandit libero volutpat sed cras. Nec tincidunt praesent semper feugiat nibh sed pulvinar
-		proin gravida. Egestas integer eget aliquet nibh praesent tristique magna.
-	</p>
-</Layout>
+    <main>
+      <section class="about-hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> ABOUT GROW BETTER BIZ</span>
+            <h1>Practical knowledge.<br /><span>Better businesses.</span></h1>
+            <p class="hero-description">
+              Grow Better Biz helps entrepreneurs and small businesses understand
+              what works, make informed decisions, and turn useful ideas into
+              meaningful progress.
+            </p>
+            <div class="hero-actions">
+              <a href="/blog/" class="primary-button">Explore our articles <span aria-hidden="true">↗</span></a>
+              <a href="#our-approach" class="text-link">How we work <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-note">Clear explanations. Practical ideas. Room to grow.</p>
+          </div>
+
+          <div class="hero-visual" aria-label="Grow Better Biz approach: learn, apply, improve and grow">
+            <div class="visual-top">
+              <span>THE GROWTH MINDSET</span>
+              <strong>GB.</strong>
+            </div>
+            <div class="growth-graphic" aria-hidden="true">
+              <div class="growth-bar bar-one"></div>
+              <div class="growth-bar bar-two"></div>
+              <div class="growth-bar bar-three"></div>
+              <div class="growth-bar bar-four"></div>
+              <div class="growth-bar bar-five"></div>
+              <span class="growth-arrow">↗</span>
+            </div>
+            <div class="visual-bottom">
+              <div>
+                <span class="visual-small">YOUR NEXT CHAPTER</span>
+                <strong>Starts with knowledge.</strong>
+              </div>
+              <span class="visual-number">01 / 04</span>
+            </div>
+            <div class="floating-note">
+              <span class="floating-icon">✦</span>
+              <div>
+                <strong>Think strategically.</strong>
+                <small>Act with purpose.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles-strip" aria-label="Our process">
+        <div class="principles-inner">
+          <span><small>01</small> LEARN</span>
+          <span class="strip-star">✳</span>
+          <span><small>02</small> APPLY</span>
+          <span class="strip-star">✳</span>
+          <span><small>03</small> IMPROVE</span>
+          <span class="strip-star">✳</span>
+          <span><small>04</small> GROW</span>
+        </div>
+      </section>
+
+      <section class="intro-section">
+        <div class="section-grid">
+          <div>
+            <span class="section-label">WHO WE ARE</span>
+            <h2>Business knowledge<br /><span>made practical.</span></h2>
+          </div>
+          <div class="section-copy">
+            <p>
+              Grow Better Biz is a practical business knowledge platform created
+              to help entrepreneurs, aspiring business owners, and small
+              businesses understand what it takes to build, improve, and grow a
+              business.
+            </p>
+            <p>
+              We believe better business decisions start with better
+              information. Our goal is to make useful knowledge easier to
+              understand, access, and apply—without making business feel more
+              complicated than it needs to be.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mission-section">
+        <div class="mission-card">
+          <span class="section-label section-label-light">OUR MISSION</span>
+          <h2>Help people move from <span>understanding</span> to action.</h2>
+          <p>
+            Our mission is to make practical business knowledge accessible to
+            people who want to start, manage, and grow successful businesses.
+            We share clear explanations, useful strategies, educational
+            resources, and actionable ideas that readers can put to work.
+          </p>
+        </div>
+      </section>
+
+      <section class="topics-section">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">WHAT YOU'LL FIND HERE</span>
+            <h2>Knowledge for every stage of growth.</h2>
+            <p>Explore the areas that help businesses build strong foundations and make progress.</p>
+          </div>
+          <a href="/blog/" class="section-link">Browse the blog ↗</a>
+        </div>
+
+        <div class="topic-grid">
+          {topics.map((topic) => (
+            <article class="topic-card">
+              <div class={`topic-art ${topic.tone}`}>
+                <span class="topic-number">{topic.number}</span>
+                <span class="topic-symbol" aria-hidden="true">
+                  {topic.number === "01" ? "↗" : topic.number === "02" ? "⌕" : topic.number === "03" ? "✳" : "▤"}
+                </span>
+                <strong>{topic.title}</strong>
+              </div>
+              <div class="topic-content">
+                <p>{topic.description}</p>
+                <a href="/blog/">Explore articles <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="audience-section">
+        <div class="audience-inner">
+          <div class="audience-heading">
+            <span class="section-label">WHO WE SERVE</span>
+            <h2>For people building<br />something better.</h2>
+            <p>
+              Whether you're at the beginning of an idea or improving an
+              established business, there's always something useful to learn.
+            </p>
+          </div>
+          <div class="audience-list">
+            <div><span>01</span><p>People exploring their first business idea.</p></div>
+            <div><span>02</span><p>Entrepreneurs building and developing businesses.</p></div>
+            <div><span>03</span><p>Small business owners improving daily operations.</p></div>
+            <div><span>04</span><p>People learning about marketing and digital growth.</p></div>
+            <div><span>05</span><p>Anyone developing practical business knowledge.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach-section" id="our-approach">
+        <div class="approach-heading">
+          <span class="section-label">OUR APPROACH</span>
+          <h2>Learn it. Apply it.<br /><span>Build from there.</span></h2>
+          <p>We aim to make business information practical rather than unnecessarily complicated.</p>
+        </div>
+
+        <div class="approach-steps">
+          <article><span>01</span><h3>Learn</h3><p>Understand important business concepts through clear explanations.</p></article>
+          <article><span>02</span><h3>Apply</h3><p>Turn useful knowledge into practical steps and informed action.</p></article>
+          <article><span>03</span><h3>Improve</h3><p>Review decisions, strengthen processes, and keep getting better.</p></article>
+          <article><span>04</span><h3>Grow</h3><p>Build towards sustainable progress with purpose and confidence.</p></article>
+        </div>
+      </section>
+
+      <section class="vision-section">
+        <div class="vision-mark">GB.</div>
+        <div>
+          <span class="section-label section-label-light">OUR VISION</span>
+          <h2>A trusted place to learn, make better decisions, and grow.</h2>
+          <p>
+            We want Grow Better Biz to become a trusted destination for practical
+            business education and resources, helping more people make informed
+            decisions and build better businesses.
+          </p>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <span class="section-label">YOUR NEXT STEP STARTS HERE</span>
+        <h2>Better decisions start<br />with better information.</h2>
+        <p>
+          Explore practical ideas, useful lessons, and resources designed to
+          help move your business forward.
+        </p>
+        <a href="/blog/" class="closing-button">Explore our articles <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a href="/" class="footer-brand">Grow Better <span>Biz.</span></a>
+        <p>Practical knowledge for building better businesses.</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/">Home</a>
+          <a href="/blog/">Blog</a>
+          <a href="/about/">About</a>
+          <a href="/#resources">Resources</a>
+        </nav>
+        <div class="copyright">© {currentYear} Grow Better Biz. All rights reserved.</div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(html) { scroll-behavior: smooth; }
+  :global(body) {
+    margin: 0;
+    color: var(--color-navy, #102b25);
+    background: var(--color-white, #fff);
+    font-family: var(--font-body, Arial, sans-serif);
+    line-height: 1.7;
+  }
+  :global(a) { text-decoration: none; }
+  .site-header { background: #fff; border-bottom: 1px solid #e5ebe6; }
+  .nav-container {
+    max-width: 1120px; min-height: 76px; margin: auto; padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 28px;
+  }
+  .brand, .footer-brand {
+    color: #102b25; font-size: 20px; font-weight: 850; letter-spacing: -1px;
+  }
+  .brand span, .footer-brand span { color: #26734d; }
+  .main-nav, .footer-links { display: flex; align-items: center; gap: 28px; }
+  .main-nav a { color: #53645c; font-size: 13px; font-weight: 650; }
+  .main-nav a:hover, .main-nav a[aria-current="page"] { color: #26734d; }
+  .nav-cta, .primary-button {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    min-height: 44px; padding: 12px 20px; background: #102b25; color: #fff;
+    border: 1px solid #102b25; border-radius: 6px; font-size: 12px; font-weight: 750;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover, .primary-button:hover { background: #26734d; border-color: #26734d; transform: translateY(-2px); }
+  .about-hero { background: #f5f7f3; }
+  .hero-inner {
+    max-width: 1120px; min-height: 510px; margin: auto; padding: 76px 24px;
+    display: grid; grid-template-columns: 1fr .95fr; align-items: center; gap: 80px;
+  }
+  .eyebrow, .section-label {
+    color: #26734d; font-size: 10px; font-weight: 850; letter-spacing: 1.7px;
+  }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+  .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: #55a77a; }
+  h1, h2, h3 { margin-top: 0; font-weight: 850; letter-spacing: -1.6px; line-height: 1.12; }
+  .hero-copy h1 { margin: 23px 0 20px; font-size: clamp(42px, 5.2vw, 64px); color: #102b25; }
+  .hero-copy h1 span, .intro-section h2 span, .approach-heading h2 span { color: #26734d; }
+  .hero-description { max-width: 510px; color: #687970; font-size: 15px; line-height: 1.9; }
+  .hero-actions { display: flex; align-items: center; gap: 24px; margin-top: 25px; }
+  .text-link, .section-link { color: #102b25; font-size: 12px; font-weight: 750; }
+  .text-link:hover, .section-link:hover { color: #26734d; }
+  .hero-note { margin-top: 38px; color: #829087; font-size: 11px; }
+  .hero-visual {
+    position: relative; min-height: 330px; padding: 27px 28px; border-radius: 9px;
+    color: #fff; background: #102b25; box-shadow: 0 22px 55px rgba(16,43,37,.13);
+  }
+  .visual-top, .visual-bottom { display: flex; align-items: center; justify-content: space-between; }
+  .visual-top span, .visual-small { color: #a9c5b4; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; }
+  .visual-top strong { font-size: 19px; letter-spacing: 1px; }
+  .growth-graphic {
+    position: relative; height: 170px; margin: 25px 0 24px; padding: 0 12px 0;
+    display: flex; align-items: end; justify-content: center; gap: 13px;
+    border-bottom: 1px solid rgba(255,255,255,.24);
+  }
+  .growth-bar { width: 13%; border-radius: 4px 4px 0 0; background: #559c76; }
+  .bar-one { height: 25%; } .bar-two { height: 39%; } .bar-three { height: 53%; }
+  .bar-four { height: 68%; } .bar-five { height: 88%; background: #a9d2b2; }
+  .growth-arrow { position: absolute; right: 0; top: 4px; color: #b9dec3; font-size: 34px; }
+  .visual-bottom strong { display: block; margin-top: 7px; font-size: 14px; }
+  .visual-number { align-self: end; color: #a9c5b4; font-size: 9px; letter-spacing: 1px; }
+  .floating-note {
+    position: absolute; right: -18px; bottom: -22px; display: flex; align-items: center;
+    gap: 12px; padding: 14px 17px; color: #102b25; background: #fff;
+    border: 1px solid #e8eee9; border-radius: 7px; box-shadow: 0 12px 30px rgba(16,43,37,.1);
+  }
+  .floating-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: #26734d; background: #edf5ef; }
+  .floating-note strong, .floating-note small { display: block; }
+  .floating-note strong { font-size: 11px; } .floating-note small { margin-top: 3px; color: #849188; font-size: 9px; }
+  .principles-strip { color: #fff; background: #102b25; }
+  .principles-inner {
+    max-width: 1120px; min-height: 64px; margin: auto; padding: 10px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 15px;
+  }
+  .principles-inner span { font-size: 10px; font-weight: 850; letter-spacing: 1.2px; }
+  .principles-inner small { margin-right: 7px; color: #a9c5b4; font-size: 9px; }
+  .strip-star { color: #7ba98a; }
+  .intro-section, .topics-section, .approach-section { max-width: 1120px; margin: auto; padding: 100px 24px; }
+  .section-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 80px; }
+  .intro-section h2, .section-heading h2, .audience-heading h2, .approach-heading h2 {
+    margin: 17px 0 0; color: #102b25; font-size: clamp(32px, 4vw, 46px);
+  }
+  .section-copy p { margin: 0 0 18px; color: #687970; font-size: 15px; line-height: 1.95; }
+  .mission-section { padding: 78px 24px; background: #f5f7f3; }
+  .mission-card { max-width: 790px; margin: auto; text-align: center; }
+  .mission-card h2 { margin: 20px 0; color: #102b25; font-size: clamp(32px, 4vw, 48px); }
+  .mission-card h2 span { color: #26734d; }
+  .mission-card p { max-width: 680px; margin: auto; color: #687970; font-size: 15px; line-height: 1.9; }
+  .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 35px; }
+  .section-heading h2 { max-width: 650px; }
+  .section-heading p { margin: 12px 0 0; color: #77867d; font-size: 14px; }
+  .section-link { white-space: nowrap; padding-bottom: 7px; }
+  .topic-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .topic-card { overflow: hidden; border: 1px solid #e2e9e3; border-radius: 8px; background: #fff; }
+  .topic-art {
+    min-height: 180px; padding: 18px; display: flex; flex-direction: column;
+    justify-content: space-between; color: #fff;
+  }
+  .topic-art.green { background: #26734d; }
+  .topic-art.light { color: #102b25; background: #d9e8d9; }
+  .topic-art.dark { background: #526b5b; }
+  .topic-art.pale { color: #102b25; background: #edf2e9; }
+  .topic-number { font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+  .topic-symbol { align-self: center; font-size: 47px; font-weight: 300; line-height: 1; opacity: .8; }
+  .topic-art strong { font-size: 16px; letter-spacing: -.4px; }
+  .topic-content { min-height: 175px; padding: 20px; display: flex; flex-direction: column; }
+  .topic-content p { margin: 0 0 20px; color: #77867d; font-size: 12px; line-height: 1.8; }
+  .topic-content a { margin-top: auto; color: #26734d; font-size: 11px; font-weight: 800; }
+  .topic-content a:hover { color: #102b25; }
+  .audience-section { padding: 85px 24px; background: #f5f7f3; }
+  .audience-inner { max-width: 1120px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 90px; }
+  .audience-heading h2 { margin-bottom: 18px; }
+  .audience-heading > p { max-width: 440px; color: #77867d; font-size: 14px; }
+  .audience-list > div { display: flex; align-items: center; gap: 22px; padding: 14px 0; border-bottom: 1px solid #dfe7df; }
+  .audience-list span { color: #26734d; font-size: 10px; font-weight: 850; }
+  .audience-list p { margin: 0; color: #34483e; font-size: 13px; font-weight: 650; }
+  .approach-section { display: grid; grid-template-columns: .85fr 1.15fr; gap: 75px; align-items: start; }
+  .approach-heading > p { max-width: 380px; color: #77867d; font-size: 14px; }
+  .approach-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 25px; }
+  .approach-steps article { padding-top: 15px; border-top: 1px solid #dfe7df; }
+  .approach-steps article > span { color: #26734d; font-size: 10px; font-weight: 850; }
+  .approach-steps h3 { margin: 10px 0 8px; color: #102b25; font-size: 21px; }
+  .approach-steps p { margin: 0; color: #77867d; font-size: 12px; line-height: 1.8; }
+  .vision-section {
+    padding: 75px 24px; display: flex; justify-content: center; align-items: center; gap: 55px;
+    color: #fff; background: #102b25;
+  }
+  .vision-mark { color: #8db99a; font-size: clamp(48px, 8vw, 85px); font-weight: 900; letter-spacing: -7px; }
+  .vision-section > div:last-child { max-width: 620px; }
+  .section-label-light { color: #a9c5b4; }
+  .vision-section h2 { margin: 15px 0; font-size: clamp(27px, 3.5vw, 39px); }
+  .vision-section p { margin: 0; color: #c0d0c6; font-size: 14px; line-height: 1.9; }
+  .closing-section { padding: 95px 24px; text-align: center; }
+  .closing-section h2 { margin: 18px 0; color: #102b25; font-size: clamp(34px, 4.5vw, 52px); }
+  .closing-section p { max-width: 570px; margin: 0 auto; color: #77867d; font-size: 14px; }
+  .closing-button {
+    display: inline-flex; align-items: center; gap: 10px; margin-top: 27px; padding: 14px 22px;
+    color: #fff; background: #102b25; border-radius: 6px; font-size: 12px; font-weight: 800;
+  }
+  .closing-button:hover { background: #26734d; }
+  .site-footer { color: #fff; background: #0b211c; }
+  .footer-inner { max-width: 1120px; margin: auto; padding: 48px 24px 25px; text-align: center; }
+  .footer-brand { color: #fff; }
+  .footer-inner > p { margin: 12px 0 24px; color: #b2c2b8; font-size: 12px; }
+  .footer-links { justify-content: center; margin-bottom: 25px; }
+  .footer-links a { color: #d4ded7; font-size: 12px; }
+  .footer-links a:hover { color: #8db99a; }
+  .copyright { padding-top: 20px; border-top: 1px solid rgba(255,255,255,.18); color: #9eafa4; font-size: 10px; }
+
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr 1fr; gap: 35px; }
+    .topic-grid { grid-template-columns: repeat(2, 1fr); }
+    .section-grid, .audience-inner, .approach-section { gap: 45px; }
+  }
+  @media (max-width: 700px) {
+    .nav-container { flex-wrap: wrap; gap: 14px; }
+    .main-nav { order: 3; width: 100%; justify-content: center; gap: 20px; }
+    .nav-cta { padding: 9px 12px; font-size: 11px; }
+    .hero-inner { grid-template-columns: 1fr; padding: 60px 24px 75px; gap: 45px; }
+    .hero-copy h1 { font-size: clamp(40px, 11vw, 58px); }
+    .hero-visual { max-width: 520px; width: calc(100% - 10px); }
+    .principles-inner { flex-wrap: wrap; justify-content: center; gap: 13px 18px; }
+    .strip-star { display: none; }
+    .intro-section, .topics-section, .approach-section { padding: 70px 24px; }
+    .section-grid, .audience-inner, .approach-section { grid-template-columns: 1fr; }
+    .section-grid { gap: 25px; }
+    .section-heading { align-items: start; flex-direction: column; }
+    .topic-grid { grid-template-columns: 1fr 1fr; }
+    .topic-art { min-height: 155px; }
+    .audience-inner { gap: 30px; }
+    .vision-section { flex-direction: column; align-items: flex-start; gap: 15px; padding: 65px 24px; }
+  }
+  @media (max-width: 440px) {
+    .brand { font-size: 17px; }
+    .main-nav { gap: 14px; }
+    .main-nav a { font-size: 12px; }
+    .hero-actions { align-items: flex-start; flex-direction: column; gap: 15px; }
+    .topic-grid, .approach-steps { grid-template-columns: 1fr; }
+    .topic-art { min-height: 165px; }
+    .floating-note { right: -5px; }
+    .footer-links { gap: 18px; }
+  }
+</style>
