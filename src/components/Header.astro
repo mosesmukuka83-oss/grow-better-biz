@@ -1,31 +1,28 @@
 
 ---
 import HeaderLink from './HeaderLink.astro';
-import { SITE_TITLE } from '../consts';
 ---
 
 <header class="site-header">
 	<nav class="nav-container" aria-label="Main navigation">
-		<!-- Brand -->
 		<a href="/" class="brand" aria-label="Grow Better Biz homepage">
 			Grow Better <span>Biz.</span>
 		</a>
 
-		<!-- Navigation links -->
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
+			<HeaderLink href="/seo-services">SEO Services</HeaderLink>
+			<HeaderLink href="/portfolio">Portfolio</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
-			<HeaderLink href="/#resources">Resources</HeaderLink>
+			<HeaderLink href="/contact">Contact</HeaderLink>
 		</div>
 
-		<!-- Main action -->
-		<a href="/blog" class="nav-cta">
-			Explore articles
+		<a href="/seo-services" class="nav-cta">
+			Our SEO services
 			<span aria-hidden="true">↗</span>
 		</a>
 
-		<!-- Mobile menu button -->
 		<button
 			class="mobile-menu-button"
 			type="button"
@@ -39,13 +36,14 @@ import { SITE_TITLE } from '../consts';
 		</button>
 	</nav>
 
-	<!-- Mobile navigation -->
 	<div class="mobile-navigation" id="mobile-navigation">
 		<HeaderLink href="/">Home</HeaderLink>
 		<HeaderLink href="/blog">Blog</HeaderLink>
+		<HeaderLink href="/seo-services">SEO Services</HeaderLink>
+		<HeaderLink href="/portfolio">Portfolio</HeaderLink>
 		<HeaderLink href="/about">About</HeaderLink>
-		<HeaderLink href="/#resources">Resources</HeaderLink>
-		<a href="/blog" class="mobile-cta">Explore articles ↗</a>
+		<HeaderLink href="/contact">Contact</HeaderLink>
+		<a href="/seo-services" class="mobile-cta">Our SEO services</a>
 	</div>
 </header>
 
@@ -74,9 +72,8 @@ import { SITE_TITLE } from '../consts';
 		top: 0;
 		z-index: 100;
 		width: 100%;
-		background: rgba(255, 255, 255, 0.96);
+		background: #ffffff;
 		border-bottom: 1px solid #e8eee9;
-		backdrop-filter: blur(12px);
 	}
 
 	.nav-container {
@@ -86,7 +83,7 @@ import { SITE_TITLE } from '../consts';
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 30px;
+		gap: 24px;
 	}
 
 	.brand {
@@ -105,7 +102,7 @@ import { SITE_TITLE } from '../consts';
 	.internal-links {
 		display: flex;
 		align-items: center;
-		gap: 32px;
+		gap: 24px;
 	}
 
 	.internal-links :global(a) {
@@ -127,20 +124,20 @@ import { SITE_TITLE } from '../consts';
 		align-items: center;
 		justify-content: center;
 		gap: 12px;
-		padding: 14px 21px;
-		border-radius: 7px;
+		padding: 14px 18px;
+		border-radius: 6px;
 		background: #102b25;
-		color: white;
+		color: #ffffff;
 		font-size: 12px;
 		font-weight: 750;
 		text-decoration: none;
-		transition: background 0.2s ease, transform 0.2s ease;
+		transition: background 0.2s ease;
+		white-space: nowrap;
 	}
 
 	.nav-cta:hover,
 	.mobile-cta:hover {
 		background: #28794f;
-		transform: translateY(-2px);
 	}
 
 	.mobile-menu-button {
@@ -150,7 +147,7 @@ import { SITE_TITLE } from '../consts';
 		padding: 10px;
 		border: 1px solid #e1e9e3;
 		border-radius: 6px;
-		background: white;
+		background: #ffffff;
 		cursor: pointer;
 	}
 
@@ -166,9 +163,26 @@ import { SITE_TITLE } from '../consts';
 		display: none;
 	}
 
-	@media (max-width: 720px) {
+	@media (max-width: 900px) {
 		.nav-container {
 			width: calc(100% - 36px);
+		}
+
+		.internal-links {
+			gap: 14px;
+		}
+
+		.internal-links :global(a) {
+			font-size: 12px;
+		}
+
+		.nav-cta {
+			padding: 12px 14px;
+		}
+	}
+
+	@media (max-width: 720px) {
+		.nav-container {
 			min-height: 68px;
 		}
 
@@ -191,7 +205,7 @@ import { SITE_TITLE } from '../consts';
 			gap: 18px;
 			padding: 22px 24px 26px;
 			border-top: 1px solid #e8eee9;
-			background: white;
+			background: #ffffff;
 		}
 
 		.mobile-navigation :global(a) {
@@ -203,7 +217,7 @@ import { SITE_TITLE } from '../consts';
 
 		.mobile-navigation .mobile-cta {
 			width: fit-content;
-			color: white;
+			color: #ffffff;
 		}
 	}
 </style>

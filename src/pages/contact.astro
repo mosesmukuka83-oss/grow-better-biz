@@ -1,0 +1,334 @@
+
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Contact Grow Better Biz | SEO Enquiries"
+      description="Get in touch with Grow Better Biz to discuss SEO keyword research, SEO blog writing and website SEO audits."
+    />
+  </head>
+
+  <body>
+    <Header />
+
+    <main>
+      <section class="contact-hero">
+        <div class="container">
+          <p class="eyebrow">LET'S TALK ABOUT YOUR BUSINESS</p>
+          <h1>Let's make it easier for customers to find you.</h1>
+          <p class="intro">
+            Tell us about your business, your website and what you want to
+            improve. We'll review your enquiry and discuss practical next steps.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">START A CONVERSATION</p>
+            <h2>What would you like help with?</h2>
+            <p>
+              Whether you need keyword research, useful SEO content or a
+              website review, share a few details so we can understand your needs.
+            </p>
+
+            <div class="service-note">
+              <h3>Our SEO services</h3>
+              <ul>
+                <li>SEO keyword research</li>
+                <li>SEO blog writing</li>
+                <li>Website SEO audits</li>
+              </ul>
+            </div>
+
+            <p class="response-note">
+              Submitting this form does not commit you to purchasing a service.
+            </p>
+          </div>
+
+          <form
+            name="client-enquiry"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="contact-form"
+          >
+            <input type="hidden" name="form-name" value="client-enquiry" />
+
+            <p class="hidden-field">
+              <label>
+                Do not fill this out:
+                <input name="bot-field" />
+              </label>
+            </p>
+
+            <div class="form-field">
+              <label for="name">Your name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="business">Business name</label>
+              <input
+                id="business"
+                name="business"
+                type="text"
+                placeholder="Your business name"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="website">Website address</label>
+              <input
+                id="website"
+                name="website"
+                type="url"
+                placeholder="https://yourwebsite.com"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="service">Which service interests you?</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service</option>
+                <option value="SEO Keyword Research">SEO Keyword Research</option>
+                <option value="SEO Blog Writing">SEO Blog Writing</option>
+                <option value="Website SEO Audit">Website SEO Audit</option>
+                <option value="Not sure yet">I'm not sure yet</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Tell us about your goals</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="What would you like to improve about your website or online visibility?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">Send enquiry</button>
+
+            <p class="form-disclaimer">
+              Your information will only be used to respond to your enquiry.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>
+
+<style>
+  :global(body) {
+    margin: 0;
+    color: #102b25;
+    background: #ffffff;
+  }
+
+  .container {
+    width: min(100% - 48px, 1120px);
+    margin: 0 auto;
+  }
+
+  .contact-hero {
+    padding: 90px 0 80px;
+    background: #f4f6f2;
+    text-align: center;
+  }
+
+  .eyebrow {
+    margin: 0 0 20px;
+    color: #28794f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+  }
+
+  .contact-hero h1 {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+  }
+
+  .intro {
+    max-width: 650px;
+    margin: 22px auto 0;
+    color: #687970;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .contact-section {
+    padding: 85px 0 100px;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .contact-copy h2 {
+    max-width: 420px;
+    margin: 0 0 18px;
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+  }
+
+  .contact-copy > p:not(.eyebrow) {
+    color: #687970;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .service-note {
+    margin-top: 38px;
+    padding-top: 24px;
+    border-top: 1px solid #e1e9e3;
+  }
+
+  .service-note h3 {
+    margin: 0 0 15px;
+    font-size: 17px;
+  }
+
+  .service-note ul {
+    padding-left: 20px;
+    color: #687970;
+    line-height: 2;
+  }
+
+  .response-note {
+    margin-top: 28px;
+    font-size: 13px !important;
+  }
+
+  .contact-form {
+    display: grid;
+    gap: 20px;
+    padding: 36px;
+    border: 1px solid #e1e9e3;
+    border-radius: 6px;
+    background: #ffffff;
+  }
+
+  .hidden-field {
+    display: none;
+  }
+
+  .form-field {
+    display: grid;
+    gap: 9px;
+  }
+
+  .form-field label {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #dce5de;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #102b25;
+    font: inherit;
+    font-size: 14px;
+  }
+
+  .form-field textarea {
+    resize: vertical;
+  }
+
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: 2px solid #28794f;
+    outline-offset: 2px;
+  }
+
+  .contact-form button {
+    width: fit-content;
+    padding: 15px 24px;
+    border: 0;
+    border-radius: 6px;
+    background: #102b25;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .contact-form button:hover {
+    background: #28794f;
+  }
+
+  .form-disclaimer {
+    margin: 0;
+    color: #78877f;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 760px) {
+    .container {
+      width: calc(100% - 36px);
+    }
+
+    .contact-hero {
+      padding: 65px 0;
+    }
+
+    .contact-grid {
+      grid-template-columns: 1fr;
+      gap: 42px;
+    }
+
+    .contact-copy h2 {
+      font-size: 30px;
+    }
+
+    .contact-form {
+      padding: 24px;
+    }
+  }
+</style>

@@ -1,5 +1,6 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
 ---
 
 <!doctype html>
@@ -14,22 +15,7 @@ import BaseHead from '../components/BaseHead.astro';
   </head>
 
   <body>
-    <header class="site-header">
-      <div class="nav-container">
-        <a href="/" class="brand" aria-label="Grow Better Biz home">
-          <span>Grow Better <strong>Biz.</strong></span>
-        </a>
-
-        <nav aria-label="Main navigation">
-          <a href="/" class="active" aria-current="page">Home</a>
-          <a href="/blog/">Blog</a>
-          <a href="/about/">About</a>
-          <a href="#resources">Resources</a>
-        </nav>
-
-        <a href="/blog/" class="nav-button">Explore articles <span aria-hidden="true">↗</span></a>
-      </div>
-    </header>
+    <Header />
 
     <main>
       <!-- HERO -->

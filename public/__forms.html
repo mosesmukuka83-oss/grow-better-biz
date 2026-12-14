@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="en">
+  <body>
+    <form
+      name="client-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="client-enquiry" />
+
+      <input name="bot-field" />
+
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="business" />
+      <input type="url" name="website" />
+
+      <select name="service">
+        <option value="SEO Keyword Research">SEO Keyword Research</option>
+        <option value="SEO Blog Writing">SEO Blog Writing</option>
+        <option value="Website SEO Audit">Website SEO Audit</option>
+        <option value="Not sure yet">I'm not sure yet</option>
+      </select>
+
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>
