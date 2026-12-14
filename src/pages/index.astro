@@ -1,6 +1,29 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
+
+const siteUrl = Astro.site ?? Astro.url;
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${siteUrl.href}#organization`,
+      name: 'Grow Better Biz',
+      url: siteUrl.href,
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl.href}#website`,
+      name: 'Grow Better Biz',
+      url: siteUrl.href,
+      publisher: {
+        '@id': `${siteUrl.href}#organization`,
+      },
+    },
+  ],
+};
 ---
 
 <!doctype html>
@@ -12,6 +35,10 @@ import Header from '../components/Header.astro';
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#102b25" />
+    <script
+        type="application/ld+json"
+        set:html={JSON.stringify(websiteSchema)}
+    ></script>
   </head>
 
   <body>

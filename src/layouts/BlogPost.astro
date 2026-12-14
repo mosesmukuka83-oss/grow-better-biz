@@ -28,11 +28,46 @@ const relatedPosts = allPosts
 			b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 	)
 	.slice(0, 3);
+
+const siteUrl = Astro.site ?? Astro.url;
+const articleUrl = new URL(Astro.url.pathname, siteUrl).href;
+
+const articleImage = heroImage
+	? new URL(heroImage.src, siteUrl).href
+	: undefined;
+
+const articleSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'BlogPosting',
+	headline: title,
+	description,
+	datePublished: pubDate.toISOString(),
+	dateModified: (updatedDate ?? pubDate).toISOString(),
+	mainEntityOfPage: {
+		'@type': 'WebPage',
+		'@id': articleUrl,
+	},
+	author: {
+		'@type': 'Organization',
+		name: 'Grow Better Biz',
+		url: siteUrl.href,
+	},
+	publisher: {
+		'@type': 'Organization',
+		name: 'Grow Better Biz',
+		url: siteUrl.href,
+	},
+	...(articleImage && { image: articleImage }),
+};
 ---
 
 <html lang="en">
 	<head>
 		<BaseHead title={title} description={description} ogType="article" />
+                <script
+                    type="application/ld+json"
+                    set:html={JSON.stringify(articleSchema)}
+                ></script>
 
 		<style>
 			:global(html) {
