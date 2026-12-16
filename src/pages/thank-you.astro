@@ -1,0 +1,96 @@
+
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="Thank You | Grow Better Biz"
+      description="Thank you for contacting Grow Better Biz. Your enquiry has been received."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+
+  <body>
+    <Header />
+
+    <main>
+      <section class="thank-you">
+        <div class="thank-you-content">
+          <p class="eyebrow">ENQUIRY RECEIVED</p>
+
+          <h1>Thank you for contacting Grow Better Biz.</h1>
+
+          <p>
+            We've received your enquiry and appreciate your interest.
+            We'll review the information you provided and get back to you.
+          </p>
+
+          <a href="/" class="button">Return to homepage</a>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>
+
+<style>
+  :global(body) {
+    margin: 0;
+    color: #102b25;
+    background: #ffffff;
+  }
+
+  .thank-you {
+    min-height: 65vh;
+    display: grid;
+    place-items: center;
+    padding: 80px 24px;
+    background: #f4f6f2;
+    text-align: center;
+  }
+
+  .thank-you-content {
+    max-width: 680px;
+  }
+
+  .eyebrow {
+    color: #28794f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+  }
+
+  .thank-you-content > p:not(.eyebrow) {
+    color: #687970;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .button {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 15px 24px;
+    border-radius: 6px;
+    background: #102b25;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .button:hover {
+    background: #28794f;
+  }
+</style>

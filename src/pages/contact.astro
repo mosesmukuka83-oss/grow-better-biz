@@ -56,6 +56,7 @@ import Footer from '../components/Footer.astro';
           <form
             name="client-enquiry"
             method="POST"
+            action="/thank-you/"
             data-netlify="true"
             netlify-honeypot="bot-field"
             class="contact-form"
@@ -112,6 +113,33 @@ import Footer from '../components/Footer.astro';
                 placeholder="https://yourwebsite.com"
               />
             </div>
+
+
+            <div class="form-field">
+              <label for="challenge">What is your biggest SEO challenge?</label>
+              <select id="challenge" name="challenge">
+                <option value="">Choose your main challenge</option>
+                <option value="Website not appearing on Google">
+                  My website is not appearing on Google
+                </option>
+                <option value="Low website traffic">
+                  My website receives very little traffic
+                </option>
+                <option value="Poor search rankings">
+                  My website ranks poorly in search results
+                </option>
+                <option value="Not enough customer enquiries">
+                  My website is not generating enough enquiries
+                </option>
+                <option value="Need SEO content">
+                  I need better website content
+                </option>
+                <option value="Need general SEO guidance">
+                  I need general SEO guidance
+                </option>
+              </select>
+            </div>
+
 
             <div class="form-field">
               <label for="service">Which service interests you?</label>
