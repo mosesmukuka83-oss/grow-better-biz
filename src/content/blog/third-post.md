@@ -6,175 +6,247 @@ heroImage: '../../assets/customer-acquisition.png'
 heroImageAlt: 'Business professional reviewing financial reports and planning business growth at a desk'
 ---
 
-Getting your first customers is one of the most important challenges when starting a small business.
+---
+title: 'How to Get Your First 10 Customers for a Small Business'
+description: 'Learn how to find your first customers using direct outreach, referrals, search, social media and practical customer tracking. Includes examples, outreach templates and a 30-day action plan.'
+pubDate: 'Dec 12 2026'
+heroImage: '../../assets/customer-acquisition.png'
+heroImageAlt: 'Business professional reviewing reports and planning a customer acquisition strategy'
+---
 
-You may have a great product, an excellent service, and a professional website, but none of these automatically guarantee sales. A business becomes sustainable when people understand what you offer, trust your solution, and are willing to pay for it.
+Getting your first customers is one of the most difficult parts of starting a small business.
 
-The good news is that you do not need thousands of followers, an expensive advertising campaign, or a large marketing budget to find your first customers.
+You may have a useful product, a professional website and a clear business idea, but none of these automatically guarantees sales. People need to discover your business, understand what you offer, recognise its value and trust you enough to make a purchase.
 
-You can start with a simple strategy: identify people who need what you offer, communicate the value of your solution, and build relationships that lead to sales.
+The challenge is knowing where to find those people and how to approach them without wasting time or money.
 
-In this guide, we explore ten practical ways to get your first 10 customers and build a foundation for long-term business growth.
+You do not necessarily need a large advertising budget, thousands of social media followers or an established reputation. You need a clear offer, a defined audience and a practical process for finding and communicating with potential customers.
+
+This guide explains how to build that process, choose suitable customer acquisition channels, approach prospects and measure your progress.
+
+It also includes a worked example, outreach templates and a simple prospect-tracking method you can adapt to your business.
 
 ## 1. Understand Exactly Who Your Customers Are
 
-Before looking for customers, you need to understand who is most likely to buy from you.
+Before looking for customers, identify the people or organisations most likely to need what you offer.
 
-Trying to sell to everyone makes marketing difficult because different people have different needs, budgets, and expectations.
+Trying to sell to everyone makes marketing difficult. Different customers have different problems, budgets, priorities and buying processes.
 
-Start by identifying your ideal customer.
+Start by answering these questions:
 
-Consider these questions:
-
-- **Demographics:** Who are your potential customers?
+- **Customer:** Who is most likely to buy your product or service?
+- **Problem:** What difficulty are they trying to solve?
 - **Location:** Where do they live or operate?
-- **Challenges:** What problems are they experiencing?
-- **Buying behaviour:** How do they currently purchase similar products or services?
-- **Budget:** Can they afford your solution?
+- **Buying behaviour:** How do they currently find or purchase similar solutions?
+- **Budget:** What might they reasonably be willing to spend?
+- **Decision-maker:** Who actually decides whether to purchase?
 
-For example, if you provide website design services, your potential customers might include small businesses that have no website or have outdated websites.
+For example, imagine you offer website design services.
 
-If you sell business management software, your customers might be businesses struggling to organise their operations.
+Your potential customers might include small businesses that have no website, businesses with outdated websites, or businesses whose websites make it difficult for visitors to enquire.
 
-The more specific your target audience, the easier it becomes to find and communicate with potential buyers.
+These are different customer situations. Understanding the difference helps you create a more relevant offer.
+
+### Create a simple customer profile
+
+| Question | Example answer |
+|---|---|
+| Business type | Independent professional services business |
+| Customer problem | Website does not clearly explain its services |
+| Desired outcome | More relevant customer enquiries |
+| Possible decision-maker | Business owner |
+| Potential solution | Website review and improvement |
+| How to find them | Google Search, LinkedIn and business directories |
+
+This is a starting hypothesis, not proof that every business in this category needs your service. Research potential customers and look for evidence of the problem before contacting them.
 
 ## 2. Start With People You Already Know
 
-Your first customers may come from your existing network.
+Your first customers may come through people you already know.
 
-Friends, former colleagues, relatives, professional contacts, and community members can help introduce your business to potential buyers.
+Friends, former colleagues, professional contacts and community members may know someone who needs your product or service.
 
 However, do not assume that everyone you know will become a customer.
 
-Instead, explain what you offer and ask whether they know someone who might benefit from it.
+Instead, explain what you offer and ask whether they know someone who might benefit.
 
 For example:
 
-"I've started offering website design services for small businesses. If you know a business owner who needs a professional website, I'd appreciate an introduction."
+> I've started offering website improvement services for small businesses. If you know a business owner who wants to make their website clearer and easier for customers to use, I'd appreciate an introduction.
 
-This approach creates opportunities without putting unnecessary pressure on people.
+This approach is straightforward and does not put unnecessary pressure on people.
 
-Your existing network can also help you collect feedback, improve your offer, and generate referrals.
+Your existing network can also help you:
+
+- Understand how potential customers describe their problems.
+- Collect feedback on your offer.
+- Identify objections or concerns.
+- Find introductions to relevant businesses.
+- Learn which customer groups are most interested.
+
+Do not treat a lack of immediate sales as proof that your idea cannot work. Use conversations to understand what needs to change.
 
 ## 3. Find Potential Customers Through Direct Outreach
 
-Direct outreach is one of the most practical ways to acquire customers when you have little or no marketing budget.
+Direct outreach means identifying potential customers and contacting them rather than waiting for them to discover your business.
 
-Rather than waiting for people to discover your business, you identify potential customers and contact them directly.
+It can be useful when you have limited marketing funds and a clearly defined audience.
 
-You can use:
+You can research potential customers through:
 
-- Google Search to find businesses in your target market.
-- LinkedIn to identify business owners and decision-makers.
-- Facebook to discover small businesses and entrepreneurs.
-- Business directories to identify potential customers.
-- Company websites to find publicly available contact information.
+- Google Search.
+- LinkedIn.
+- Facebook business pages and communities.
+- Business directories.
+- Industry associations.
+- Company websites.
 
-Once you identify a potential customer, investigate their business and look for a problem your product or service could solve.
+The important part is not simply finding contact details. It is understanding whether the business is a reasonable prospect.
 
-Avoid sending generic messages to hundreds of businesses.
+### Research before contacting a business
 
-A personalised message that demonstrates an understanding of the customer's situation is more useful.
+Suppose you provide website SEO audits.
 
-For example:
+Before contacting a business, check:
 
-"Hello, I came across your business and noticed that your website could make it easier for potential customers to understand your services and contact you. I help small businesses improve their online presence. Would you be interested in seeing a few suggestions?"
+1. Does it have a website?
+2. Can you understand what it sells from the homepage?
+3. Does the website clearly explain its services?
+4. Can a visitor easily find contact information?
+5. Are there obvious issues worth investigating?
+6. Is your service relevant to the business?
 
-Keep your communication professional, relevant, and respectful.
+Do not claim that a website has serious SEO problems without checking. A quick visual inspection cannot establish every technical or search performance issue.
 
-## 4. Use Social Media to Demonstrate Your Value
+### A practical outreach template
 
-Social media can help small businesses reach potential customers without immediately spending money on advertising.
+**Subject: A suggestion for [Business Name]'s website**
 
-However, simply creating social media accounts and posting promotional messages is unlikely to build a strong customer base.
+> Hello [Name],
+>
+> I came across [Business Name] while researching businesses in [industry/location].
+>
+> I noticed [specific observation about the website or online presence]. This may be an opportunity to make it easier for potential customers to understand your services and find relevant information.
+>
+> I work on practical website SEO improvements for small businesses. Would you be open to receiving a few suggestions?
+>
+> Regards,  
+> [Your Name]  
+> Grow Better Biz  
+> [Website]
 
-Focus on demonstrating your expertise and helping your audience.
+Personalise the observation for every business. Do not send the same message to large lists of unrelated recipients, and respect requests not to be contacted again.
 
-For example, you could publish:
+## 4. Choose the Right Customer Acquisition Channel
 
-- Practical tips related to your industry.
-- Common mistakes customers should avoid.
-- Before-and-after examples of your work.
-- Short demonstrations of your products or services.
-- Answers to frequently asked questions.
-- Customer testimonials, with permission.
+Not every marketing channel works equally well for every business.
 
-Choose platforms where your potential customers are already active.
+A local restaurant, an online software company and a professional consulting business may need very different approaches.
 
-Facebook can be useful for reaching local communities and small businesses. LinkedIn can help businesses offering professional services connect with decision-makers.
+Use this table to identify a sensible starting point.
 
-Consistency and useful information help build familiarity and trust over time.
+| Channel | Particularly useful when | First action |
+|---|---|---|
+| Direct outreach | You can identify specific potential buyers | Research and contact relevant prospects |
+| Referrals | People already know or trust your business | Ask for relevant introductions |
+| Google Search | Customers search for the problem you solve | Create useful pages answering those questions |
+| Social media | Your audience actively uses a particular platform | Publish relevant demonstrations and advice |
+| Partnerships | Other businesses serve a similar audience | Identify complementary businesses |
+| Communities | Customers discuss their problems in groups or forums | Answer questions and contribute useful information |
 
-## 5. Offer a Small First Step
+You do not need to use every channel at once.
+
+Choose one or two that match your customer, offer and available resources. Test them, record what happens and adjust your approach.
+
+### Why Google Search can be valuable
+
+Some potential customers actively search for solutions rather than waiting to see an advertisement.
+
+For example, a business owner might search for:
+
+- Website SEO services for small businesses.
+- How to improve Google visibility.
+- How to find keywords for a business website.
+- Why a website receives visitors but no enquiries.
+
+Creating useful pages that answer relevant questions can help your business become discoverable.
+
+However, appearing in Google Search is not guaranteed, and ranking for a query does not automatically generate customers. Your content must answer the visitor's question and make the next step clear.
+
+## 5. Use Social Media to Demonstrate Your Value
+
+Social media can help a small business reach potential customers without immediately spending money on advertising.
+
+However, creating accounts and publishing repeated promotional messages is not a complete customer acquisition strategy.
+
+Focus on demonstrating what you know and helping your audience.
+
+Depending on your business, useful content could include:
+
+- Answers to common customer questions.
+- Short demonstrations of your product or service.
+- Explanations of common mistakes.
+- Practical checklists.
+- Examples of how a problem can be solved.
+- Honest examples of your work.
+
+For example, a website consultant could publish a short review explaining why a business homepage should make its services and contact options easy to find.
+
+A bookkeeping service could explain common record-keeping mistakes that make financial reporting difficult.
+
+Choose platforms based on where your potential customers are active, rather than trying to maintain every social media account.
+
+Consistency matters, but relevance and usefulness matter more than publishing simply to stay active.
+
+## 6. Offer a Small, Useful First Step
 
 Some potential customers may be interested in your offer but uncertain about committing to a purchase.
 
-You can make the buying decision easier by offering a smaller first step.
+A smaller first step can make it easier for them to understand your value.
 
-Depending on your business, this might include:
+Depending on your business, this could be:
 
-- A free initial consultation.
-- A basic website audit.
+- An initial consultation.
+- A short website review.
 - A product demonstration.
 - A sample of your work.
 - A limited trial.
-- A small introductory service.
+- A clearly defined introductory service.
 
-For example, a digital marketing consultant could offer a short review of a business's website and identify three opportunities for improvement.
+For example, a website SEO consultant might offer a short preliminary review identifying three areas worth investigating.
 
-This gives the potential customer an opportunity to experience your expertise before committing to a larger service.
+The review should be honest about its limitations. A brief review is not the same as a comprehensive technical SEO audit.
 
-Be careful not to provide unlimited free work. Your objective is to demonstrate value and create a clear path towards a paid solution.
-
-## 6. Ask for Referrals
-
-Satisfied customers can become an important source of new business.
-
-When someone has a positive experience with your product or service, they may be willing to recommend you to other people.
-
-However, referrals do not always happen automatically.
-
-Ask satisfied customers whether they know someone who might benefit from your service.
-
-You can also introduce a simple referral arrangement where appropriate.
-
-For example:
-
-"If you know another business that could benefit from our service, we'd appreciate an introduction."
-
-Make it easy for customers to share your contact information or website.
-
-Over time, referrals can help you acquire customers without relying entirely on direct marketing.
+Be careful not to provide unlimited unpaid work. Define what the first step includes and explain what a paid engagement would involve.
 
 ## 7. Build Trust Before Asking for a Sale
 
-People are more likely to purchase from businesses they trust.
+People need reasons to trust a business, particularly when it is new.
 
-This is particularly important for new businesses that do not yet have an established reputation.
-
-You can build trust by:
+You can build credibility by:
 
 - Clearly explaining your products and services.
-- Displaying accurate contact information.
-- Publishing useful and relevant content.
-- Showing examples of your work.
-- Being transparent about pricing.
+- Providing accurate contact information.
+- Publishing useful educational material.
+- Showing genuine examples of your work.
+- Explaining your process.
+- Being transparent about pricing and limitations.
 - Responding professionally to enquiries.
 - Delivering what you promise.
 
-If you have completed projects, ask customers for honest testimonials.
+If you have completed paid projects, ask customers for honest feedback or testimonials, with their permission.
 
-If you are just starting, demonstrate your capabilities through sample projects and practical examples.
+If you are just starting, demonstrate your capabilities through sample projects, practical demonstrations and clearly labelled portfolio work.
 
-Never invent customer reviews or claim to have experience you do not possess.
+Never invent testimonials, customer numbers or results.
 
-Trust is built through consistent actions, not simply attractive marketing.
+Trust develops through consistent and verifiable actions.
 
 ## 8. Participate in Relevant Communities
 
-Your potential customers may already be participating in online and offline communities.
+Your potential customers may already be discussing their problems in online or offline communities.
 
-Look for places where people discuss problems related to your product or service.
+Look for places where people ask questions related to your product or service.
 
 These could include:
 
@@ -183,137 +255,238 @@ These could include:
 - Local business associations.
 - Industry networking events.
 - Online discussion forums.
-- Local entrepreneur communities.
+- Entrepreneur communities.
 
-Participate by answering questions, sharing useful information, and helping people understand their challenges.
+Participate by answering questions and sharing useful information.
 
-Avoid joining communities simply to advertise your business repeatedly.
+Avoid joining communities simply to advertise repeatedly. Many communities have rules against unsolicited promotion.
 
-The objective is to become a helpful and credible participant.
-
-When an appropriate opportunity arises, introduce your solution naturally.
+The objective is to become a helpful participant. When your service is relevant to a discussion, explain how it could help without exaggerating what it can achieve.
 
 ## 9. Follow Up With Potential Customers
 
-Not every potential customer will purchase immediately.
+Not every interested prospect will purchase immediately.
 
-Some people need more information, time to consider an offer, or approval from someone else.
+Some people need additional information, time to consider an offer or approval from another decision-maker.
 
-This is why following up is an important part of customer acquisition.
-
-If someone expresses interest but does not make a purchase, send a polite follow-up message after a reasonable interval.
+A polite follow-up can help keep a genuine conversation moving.
 
 For example:
 
-"Hello, I wanted to follow up on our previous conversation about improving your business website. I'd be happy to answer any questions or explain how the service could help your business."
+> Hello [Name],
+>
+> I wanted to follow up on our previous conversation about improving [specific business need].
+>
+> If this is still something you're considering, I'd be happy to answer any questions or explain the next steps.
+>
+> Regards,  
+> [Your Name]
 
-Keep track of:
+Avoid sending repeated messages when someone does not respond. Respect their time and any request to stop contacting them.
 
-- The customer's name.
-- Their business.
-- Their contact details.
-- The product or service they are interested in.
-- The date of your last conversation.
-- The next follow-up date.
-- Their current status.
+### Track your prospects
 
-You can manage this information using a simple spreadsheet.
+A simple spreadsheet can help you remember who you contacted and what happened.
 
-A basic customer tracking system helps you stay organised and prevents promising opportunities from being forgotten.
+| Prospect | Business | Contact date | Status | Next action |
+|---|---|---|---|---|
+| Prospect A | Example business | 5 Jan | Contacted | Follow up if appropriate |
+| Prospect B | Example business | 6 Jan | Interested | Send service details |
+| Prospect C | Example business | 7 Jan | No response | Review later |
 
-## 10. Deliver Excellent Service and Learn From Every Customer
+You can expand the spreadsheet with these columns:
 
-Getting your first customer is important, but delivering a positive experience is what creates opportunities for repeat business and referrals.
+- Business website.
+- Contact person's name.
+- Publicly available contact channel.
+- Specific business problem observed.
+- Service that may be relevant.
+- Last contact date.
+- Next follow-up date.
+- Response or objection.
+- Outcome.
 
-When someone purchases from you:
+Only collect information that is relevant to your business activity and handle personal information responsibly.
+
+## 10. Deliver Good Service and Learn From Every Customer
+
+Getting your first customer is important, but delivering a positive experience creates opportunities for repeat business and referrals.
+
+When someone purchases:
 
 1. Understand their expectations.
 2. Agree on what you will deliver.
-3. Communicate throughout the process.
-4. Deliver within the agreed timeframe.
-5. Ask for feedback.
-6. Resolve problems professionally.
-7. Request a testimonial or referral when appropriate.
+3. Confirm the scope, price and timeframe.
+4. Communicate throughout the process.
+5. Deliver the agreed work.
+6. Ask for feedback.
+7. Address problems professionally.
+8. Request a testimonial or referral when appropriate.
 
-Your first customers are also an opportunity to learn.
+Your first customers can also help you understand which parts of your offer are most valuable.
 
-Pay attention to the questions they ask, the problems they experience, and the reasons they decide to purchase.
+Pay attention to:
 
-This information can help you improve your product, pricing, marketing, and customer experience.
+- The questions they ask.
+- The problems they mention.
+- Their reasons for purchasing.
+- Their concerns about price.
+- What they found useful.
+- What they expected but did not receive.
 
-## A Practical 30-Day Plan to Get Your First 10 Customers
+Use this information to improve your offer and customer experience.
 
-You do not need to implement every marketing strategy simultaneously.
+## A Worked Example: Finding Customers for a Small Business Service
 
-Start with a manageable plan and focus on consistent activity.
+Imagine you have started a small business offering website SEO audits to independent professional service businesses.
+
+You want to find businesses that could genuinely benefit from understanding and improving their search visibility.
+
+Here is how you could approach the task.
+
+### Step 1: Define the customer
+
+Your initial audience might be independent professional service businesses with an existing website.
+
+You are not targeting every business. You are looking for businesses where website visibility or website usability may be relevant to their goals.
+
+### Step 2: Research potential businesses
+
+Use Google Search, LinkedIn and relevant directories to identify businesses.
+
+For each prospect, record:
+
+- Business name.
+- Website.
+- Industry.
+- Relevant contact channel.
+- A specific observation.
+- Why your service may be relevant.
+
+### Step 3: Investigate the website
+
+Suppose you find a professional services business.
+
+You observe that its homepage explains the business generally but does not make its main services particularly clear.
+
+That is a possible usability observation. It is not proof that Google has a ranking problem.
+
+You could investigate the page further before making any SEO recommendation.
+
+### Step 4: Make a relevant introduction
+
+Contact the business with a short message explaining what you noticed and offering to share a few suggestions.
+
+Do not promise that your service will deliver a particular ranking or number of enquiries.
+
+### Step 5: Record the outcome
+
+If the business responds, record its questions and determine whether it is interested in a paid service.
+
+If it does not respond, do not assume the business needs your service. Move on to other relevant prospects.
+
+### Step 6: Learn from the process
+
+After contacting a group of prospects, review:
+
+- How many were genuinely relevant?
+- How many messages reached the right person?
+- What questions did people ask?
+- Which problems generated interest?
+- Did the offer make sense to the businesses?
+- What should be improved?
+
+This process helps you make better decisions instead of relying on guesswork.
+
+## A Practical 30-Day Customer Acquisition Plan
+
+You do not need to implement every strategy simultaneously.
+
+Start with a manageable plan and focus on learning from actual customer interactions.
 
 ### Week 1: Prepare Your Business
 
 - Define your ideal customer.
 - Identify the problem your business solves.
 - Create a clear product or service offer.
-- Prepare a simple portfolio or demonstration.
+- Prepare a portfolio or demonstration.
 - Set up professional contact channels.
+- Prepare a simple prospect-tracking spreadsheet.
 
-### Week 2: Find Potential Customers
+### Week 2: Research Potential Customers
 
-- Identify 30 relevant potential customers.
-- Research their businesses and challenges.
-- Find appropriate contact channels.
+- Identify a first group of relevant businesses.
+- Research their websites and online presence.
+- Find appropriate public contact channels.
+- Record the specific problems you observe.
 - Prepare personalised outreach messages.
-- Start contacting potential customers.
 
-### Week 3: Build Relationships
+### Week 3: Start Conversations
 
-- Continue contacting potential customers.
-- Publish useful social media content.
+- Contact relevant prospects.
+- Share useful information on appropriate platforms.
 - Participate in relevant communities.
-- Follow up with interested prospects.
-- Arrange demonstrations or consultations.
+- Respond to interested prospects.
+- Record questions and objections.
+- Follow up where appropriate.
 
-### Week 4: Convert and Improve
+### Week 4: Review and Improve
 
-- Focus on the most interested prospects.
-- Explain your offer and pricing clearly.
-- Address customer questions.
-- Close your first sales where possible.
-- Request feedback from customers.
-- Improve your approach based on results.
+- Review the responses you received.
+- Identify which customer group showed the most interest.
+- Evaluate whether your offer was clear.
+- Improve your pricing or service explanation if necessary.
+- Continue conversations with interested prospects.
+- Record lessons for the next month.
 
-**Important:** Ten customers in 30 days is a target, not a guaranteed outcome. Results depend on your market, offer, pricing, and sales activity.
+**Important:** Getting ten customers in 30 days is an aspiration, not a guaranteed outcome. Results depend on the business, customer demand, offer, pricing, market and sales activity.
 
-## How to Measure Your Progress
+## How to Measure Your Customer Acquisition Progress
 
-Do not measure your success only by the number of people who respond to your marketing.
+Do not measure success only by the number of people who respond to your marketing.
 
-Track the entire customer acquisition process.
+Track the steps between identifying a potential customer and making a sale.
 
-| Metric | Initial target |
-|---|---:|
-| Potential customers identified | 30 |
-| Personalised outreach messages | 30 |
-| Meaningful conversations | 10 |
-| Serious enquiries | 5 |
-| Paying customers | 10 |
+| Metric | What it measures |
+|---|---|
+| Prospects identified | How many potential customers you researched |
+| Relevant prospects | How many appeared to fit your customer profile |
+| Outreach sent | How many personalised introductions you made |
+| Responses | How many people replied |
+| Meaningful conversations | How many genuine discussions took place |
+| Qualified enquiries | How many people had a relevant need and interest |
+| Proposals sent | How many received a defined offer |
+| Paying customers | How many purchased |
 
-These are planning targets, not industry benchmarks. You may need more prospects and conversations to reach ten paying customers.
+### An illustrative example
 
-Review your progress every week and identify where potential customers are dropping out of the process.
+Suppose you research 30 businesses.
 
-For example, if people respond but do not purchase, you may need to improve your offer, pricing, or sales communication.
+After reviewing them, you decide that 20 are relevant to your service. You contact those businesses and receive four replies. Two develop into serious discussions, and one purchases.
+
+These numbers are purely illustrative. They are not industry averages or a forecast.
+
+The value of tracking the process is that you can identify where improvements are needed.
+
+For example:
+
+- If few prospects are relevant, improve your customer research.
+- If messages receive no replies, review your targeting and outreach.
+- If people respond but show little interest, reconsider the problem you are solving.
+- If people are interested but do not purchase, review the offer, pricing and sales process.
+
+Review the process regularly rather than assuming that sending more messages will automatically produce more sales.
 
 ## Final Thoughts
 
-Getting your first 10 customers does not require a complicated marketing strategy or a large advertising budget.
+Getting your first customers does not require a complicated marketing system or a large advertising budget.
 
-It requires understanding your customers, identifying their problems, communicating the value of your solution, and consistently building relationships.
+It requires understanding who needs your solution, identifying where those people can be found, communicating the value of your offer and learning from every interaction.
 
-Start with the people and resources available to you.
+Start with a manageable customer group. Research before contacting people. Use channels that match your audience. Track your conversations and improve your approach based on what happens.
 
-Use direct outreach, referrals, social media, and relevant communities to find potential buyers. Deliver excellent service and learn from every interaction.
+Most importantly, focus on solving a real problem rather than trying to make your business look successful before you have established that people are willing to pay for what you offer.
 
-Most importantly, do not spend all your time trying to make your business look successful before proving that people are willing to pay for what you offer.
+Your first customers are not only a source of revenue. They are an opportunity to understand your market and build a better business.
 
-Your first ten customers can teach you more about building a sustainable business than months of planning without real customer interaction.
-
-**At Grow Better Biz, our goal is to help you make smarter business decisions through practical knowledge, clear explanations, and useful strategies.**
+**At Grow Better Biz, our goal is to help small businesses make better decisions through practical knowledge, clear explanations and useful resources.**
