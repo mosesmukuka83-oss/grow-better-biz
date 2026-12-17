@@ -135,7 +135,7 @@ Do not claim that a website has serious SEO problems without checking. A quick v
 > Grow Better Biz  
 > [Website]
 
-Personalise the observation for every business. Do not send the same message to large lists of unrelated recipients, and respect requests not to be contacted again.
+If improving your website's visibility is part of your customer acquisition strategy, explore our [SEO services for small businesses](/seo-services/). We offer practical support with keyword research, SEO content and website audits.
 
 ## 4. Choose the Right Customer Acquisition Channel
 
@@ -169,7 +169,7 @@ For example, a business owner might search for:
 - How to find keywords for a business website.
 - Why a website receives visitors but no enquiries.
 
-Creating useful pages that answer relevant questions can help your business become discoverable.
+Creating useful pages that answer relevant questions can help your business become discoverable. However, getting indexed by Google does not necessarily mean your website will receive visitors. Read our guide on [why your small business website may be getting no traffic from Google even though it's indexed](/blog/website-indexed-no-traffic/) to understand the difference between indexing and ranking.
 
 However, appearing in Google Search is not guaranteed, and ranking for a query does not automatically generate customers. Your content must answer the visitor's question and make the next step clear.
 
@@ -487,7 +487,7 @@ Start with a manageable customer group. Research before contacting people. Use c
 
 Most importantly, focus on solving a real problem rather than trying to make your business look successful before you have established that people are willing to pay for what you offer.
 
-Your first customers are not only a source of revenue. They are an opportunity to understand your market and build a better business.
+If your business already has a website but struggles to attract customers through Google, Grow Better Biz can help you identify practical opportunities to improve your online visibility. [Explore our SEO services](/seo-services/) or [contact us to discuss your website](/contact/).
 
 **At Grow Better Biz, our goal is to help small businesses make better decisions through practical knowledge, clear explanations and useful resources.**
 
