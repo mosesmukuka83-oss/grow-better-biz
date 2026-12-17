@@ -490,3 +490,21 @@ Most importantly, focus on solving a real problem rather than trying to make you
 Your first customers are not only a source of revenue. They are an opportunity to understand your market and build a better business.
 
 **At Grow Better Biz, our goal is to help small businesses make better decisions through practical knowledge, clear explanations and useful resources.**
+
+## Free Download: First 10 Customers Prospect Tracker
+
+Finding potential customers is easier when you have a simple system for organising your research and outreach.
+
+We've created a free spreadsheet to help you put the steps in this guide into practice.
+
+With this tracker, you can:
+
+- Record potential customers and their business details.
+- Identify why each business may need your product or service.
+- Plan personalised outreach opportunities.
+- Track messages, replies and follow-ups.
+- Monitor your progress towards winning your first customers.
+
+**[Download the free First 10 Customers Prospect Tracker](/downloads/first-10-customers-prospect-tracker.xlsx)**
+
+The spreadsheet is free to use. Start with five carefully researched prospects and update your tracker as you make progress.
