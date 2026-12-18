@@ -171,7 +171,7 @@ For example, a business owner might search for:
 
 Creating useful pages that answer relevant questions can help your business become discoverable. However, getting indexed by Google does not necessarily mean your website will receive visitors. Read our guide on [why your small business website may be getting no traffic from Google even though it's indexed](/blog/website-indexed-no-traffic/) to understand the difference between indexing and ranking.
 
-However, appearing in Google Search is not guaranteed, and ranking for a query does not automatically generate customers. Your content must answer the visitor's question and make the next step clear.
+However, appearing in Google Search is not guaranteed, and ranking for a query does not automatically generate customers. Your content must answer the visitor's question and make the next step clear. If your business needs help improving its online visibility, explore our SEO services for small businesses to see how keyword research, SEO blog writing and website SEO audits can help.
 
 ## 5. Use Social Media to Demonstrate Your Value
 
@@ -489,7 +489,7 @@ Most importantly, focus on solving a real problem rather than trying to make you
 
 If your business already has a website but struggles to attract customers through Google, Grow Better Biz can help you identify practical opportunities to improve your online visibility. [Explore our SEO services](/seo-services/) or [contact us to discuss your website](/contact/).
 
-**At Grow Better Biz, our goal is to help small businesses make better decisions through practical knowledge, clear explanations and useful resources.**
+**At Grow Better Biz, our goal is to help small businesses make better decisions through practical knowledge, clear explanations and useful resources. If you're ready to improve how customers discover your business online, explore our SEO services and learn how we can help strengthen your website's search visibility.**
 
 ## Free Download: First 10 Customers Prospect Tracker
 
